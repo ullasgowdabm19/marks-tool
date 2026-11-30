@@ -6,6 +6,7 @@ MARKS = [72, 65, 88, 91, 54]
 def main():
     settings = load_env()
     print(settings["APP_NAME"])
+<<<<<<< HEAD
     print("Count   :", len(MARKS))
     print("Average :", average(MARKS))
     print("Highest :", highest(MARKS))
@@ -122,6 +123,16 @@ def main():
     print("Count :", len(MARKS))
     print("Average:", average(MARKS))
     print("Highest:", highest(MARKS))
+=======
+    print("Count:", len(MARKS))
+    print("Average:", average(MARKS))
+    print("Highest:", highest(MARKS))
+    print("Lowest:", lowest(MARKS))
+    pass_mark = int(settings["PASS_MARK"])
+    print("Passed:", pass_count(MARKS, pass_mark), "of", len(MARKS))
+if __name__ == "__main__":
+    main()
+>>>>>>> e7f719c (Ullas)
 
 if __name__ == "__main__":
     main()
